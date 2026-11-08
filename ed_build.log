@@ -1,0 +1,1312 @@
+Reusing configuration cache.
+> Task :createMinecraftArtifacts UP-TO-DATE
+
+> Task :compileJava FAILED
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/renderer/CinnamonBoatRenderer.java:20: error: cannot find symbol
+    private final Map<CinnamonBoat.Type, Pair<Identifier, ListModel<Boat>>> boatResources;
+                                                          ^
+  symbol:   class ListModel
+  location: class CinnamonBoatRenderer
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/renderer/CinnamonBoatRenderer.java:33: error: cannot find symbol
+    private BoatModel createBoatModel(EntityRendererProvider.Context context, CinnamonBoat.Type type, boolean hasChest) {
+            ^
+  symbol:   class BoatModel
+  location: class CinnamonBoatRenderer
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/renderer/CinnamonBoatRenderer.java:51: error: cannot find symbol
+    public Pair<Identifier, ListModel<Boat>> getModelWithLocation(Boat boat) {
+                            ^
+  symbol:   class ListModel
+  location: class CinnamonBoatRenderer
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:11: error: cannot find symbol
+import net.minecraft.client.model.BoatModel;
+                                 ^
+  symbol:   class BoatModel
+  location: package net.minecraft.client.model
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:12: error: cannot find symbol
+import net.minecraft.client.model.ChestBoatModel;
+                                 ^
+  symbol:   class ChestBoatModel
+  location: package net.minecraft.client.model
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:15: error: cannot find symbol
+import net.minecraft.client.renderer.blockentity.SignRenderer;
+                                                ^
+  symbol:   class SignRenderer
+  location: package net.minecraft.client.renderer.blockentity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:27: error: cannot find symbol
+import net.neoforged.neoforge.client.event.RegisterRecipeBookCategoriesEvent;
+                                          ^
+  symbol:   class RegisterRecipeBookCategoriesEvent
+  location: package net.neoforged.neoforge.client.event
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:40: error: cannot find symbol
+    public static void registerRecipeBookCategories(RegisterRecipeBookCategoriesEvent event) {
+                                                    ^
+  symbol:   class RegisterRecipeBookCategoriesEvent
+  location: class ClientSetupEvents
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:19: error: cannot find symbol
+import net.minecraft.world.inventory.ClickType;
+                                    ^
+  symbol:   class ClickType
+  location: package net.minecraft.world.inventory
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:126: error: cannot find symbol
+    protected void slotClicked(Slot slot, int mouseX, int mouseY, ClickType clickType) {
+                                                                  ^
+  symbol:   class ClickType
+  location: class JuicerScreen
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:23: error: cannot find symbol
+import net.minecraft.network.chat.Component.Serializer;
+                                           ^
+  symbol:   class Serializer
+  location: interface Component
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:443: error: cannot find symbol
+   protected void applyImplicitComponents(BlockEntity.DataComponentInput componentInput) {
+                                                     ^
+  symbol:   class DataComponentInput
+  location: class BlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/recipebook/RecipeCategories.java:6: error: cannot find symbol
+import net.minecraft.client.RecipeBookType;
+                           ^
+  symbol:   class RecipeBookType
+  location: package net.minecraft.client
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/recipebook/RecipeCategories.java:9: error: cannot find symbol
+import net.neoforged.neoforge.client.event.RegisterRecipeBookCategoriesEvent;
+                                          ^
+  symbol:   class RegisterRecipeBookCategoriesEvent
+  location: package net.neoforged.neoforge.client.event
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/recipebook/RecipeCategories.java:20: error: cannot find symbol
+    public static void init(RegisterRecipeBookCategoriesEvent event) {
+                            ^
+  symbol:   class RegisterRecipeBookCategoriesEvent
+  location: class RecipeCategories
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/item/CinnamonBoatItem.java:8: error: cannot find symbol
+import net.minecraft.world.InteractionResultHolder;
+                          ^
+  symbol:   class InteractionResultHolder
+  location: package net.minecraft.world
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/item/CinnamonBoatItem.java:38: error: cannot find symbol
+    public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
+           ^
+  symbol:   class InteractionResultHolder
+  location: class CinnamonBoatItem
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/item/LilypadCropItem.java:8: error: cannot find symbol
+import net.minecraft.world.InteractionResultHolder;
+                          ^
+  symbol:   class InteractionResultHolder
+  location: package net.minecraft.world
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/item/LilypadCropItem.java:28: error: cannot find symbol
+    public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
+           ^
+  symbol:   class InteractionResultHolder
+  location: class LilypadCropItem
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:8: error: cannot find symbol
+import net.minecraft.world.entity.npc.VillagerProfession;
+                                     ^
+  symbol:   class VillagerProfession
+  location: package net.minecraft.world.entity.npc
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:9: error: cannot find symbol
+import net.minecraft.world.entity.npc.VillagerTrades;
+                                     ^
+  symbol:   class VillagerTrades
+  location: package net.minecraft.world.entity.npc
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:15: error: cannot find symbol
+import net.neoforged.neoforge.common.BasicItemListing;
+                                    ^
+  symbol:   class BasicItemListing
+  location: package net.neoforged.neoforge.common
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:16: error: cannot find symbol
+import net.neoforged.neoforge.event.village.VillagerTradesEvent;
+                                           ^
+  symbol:   class VillagerTradesEvent
+  location: package net.neoforged.neoforge.event.village
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:17: error: cannot find symbol
+import net.neoforged.neoforge.event.village.WandererTradesEvent;
+                                           ^
+  symbol:   class WandererTradesEvent
+  location: package net.neoforged.neoforge.event.village
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:32: error: cannot find symbol
+    public static void onVillagerTrades(VillagerTradesEvent event) {
+                                        ^
+  symbol:   class VillagerTradesEvent
+  location: class EDVillagerEvents
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:47: error: cannot find symbol
+    public static void onWandererTrades(WandererTradesEvent event) {
+                                        ^
+  symbol:   class WandererTradesEvent
+  location: class EDVillagerEvents
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:55: error: cannot find symbol
+    public static BasicItemListing emeraldForItemsTrade(ItemLike item, int count, int maxTrades, int xp) {
+                  ^
+  symbol:   class BasicItemListing
+  location: class EDVillagerEvents
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:59: error: cannot find symbol
+    public static BasicItemListing itemForEmeraldTrade(ItemLike item, int count, int maxTrades, int xp) {
+                  ^
+  symbol:   class BasicItemListing
+  location: class EDVillagerEvents
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/crafting/JuicerRecipe.java:153: error: interface expected here
+   public static class Serializer implements RecipeSerializer<JuicerRecipe> {
+                                             ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/JuicerBlock.java:43: error: cannot find symbol
+    public static final DirectionProperty FACING;
+                        ^
+  symbol:   class DirectionProperty
+  location: class JuicerBlock
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/EnumParameters.java:4: error: cannot find symbol
+import net.minecraft.client.RecipeBookType;
+                           ^
+  symbol:   class RecipeBookType
+  location: package net.minecraft.client
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/EnumParameters.java:13: error: cannot find symbol
+    public static final EnumProxy<RecipeBookType> PROXY_JUICING_SEARCH = new EnumProxy<>(
+                                  ^
+  symbol:   class RecipeBookType
+  location: class EnumParameters
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/EnumParameters.java:16: error: cannot find symbol
+    public static final EnumProxy<RecipeBookType> PROXY_JUICING_DRINKS = new EnumProxy<>(
+                                  ^
+  symbol:   class RecipeBookType
+  location: class EnumParameters
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/EnumParameters.java:19: error: cannot find symbol
+    public static final EnumProxy<RecipeBookType> PROXY_JUICING_MISC = new EnumProxy<>(
+                                  ^
+  symbol:   class RecipeBookType
+  location: class EnumParameters
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/EDConfig.java:11: error: cannot find symbol
+@EventBusSubscriber(modid = ExpandedDelight.MODID, bus = EventBusSubscriber.Bus.MOD)
+                                                   ^
+  symbol:   method bus()
+  location: @interface EventBusSubscriber
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/EDConfig.java:11: error: cannot find symbol
+@EventBusSubscriber(modid = ExpandedDelight.MODID, bus = EventBusSubscriber.Bus.MOD)
+                                                                           ^
+  symbol:   variable Bus
+  location: @interface EventBusSubscriber
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/renderer/CinnamonBoatRenderer.java:23: error: incompatible types: boolean cannot be converted to ModelLayerLocation
+        super(context, false);
+                       ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/renderer/CinnamonBoatRenderer.java:36: error: cannot find symbol
+        return hasChest ? new ChestBoatModel(baked) : new BoatModel(baked);
+                              ^
+  symbol:   class ChestBoatModel
+  location: class CinnamonBoatRenderer
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/renderer/CinnamonBoatRenderer.java:36: error: cannot find symbol
+        return hasChest ? new ChestBoatModel(baked) : new BoatModel(baked);
+                                                          ^
+  symbol:   class BoatModel
+  location: class CinnamonBoatRenderer
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/renderer/CinnamonBoatRenderer.java:54: error: incompatible types: Boat cannot be converted to CinnamonChestBoat
+        } else if (boat instanceof CinnamonChestBoat cinnamonChestBoat) {
+                   ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/entity/CinnamonBoat.java:24: error: constructor Boat in class Boat cannot be applied to given types;
+        super(entityType, level);
+        ^
+  required: EntityType<? extends Boat>,Level,Supplier<Item>
+  found:    EntityType<CAP#1>,Level
+  reason: actual and formal argument lists differ in length
+  where CAP#1 is a fresh type-variable:
+    CAP#1 extends Boat from capture of ? extends Boat
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/entity/CinnamonBoat.java:45: error: method contains in class CompoundTag cannot be applied to given types;
+        if (compound.contains("Type", 8)) {
+                    ^
+  required: String
+  found:    String,int
+  reason: actual and formal argument lists differ in length
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/entity/CinnamonBoat.java:46: error: incompatible types: Optional<String> cannot be converted to String
+            this.setModel(Type.byName(compound.getString("Type")));
+                                                        ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/entity/CinnamonBoat.java:50: error: getDropItem() in CinnamonBoat cannot override getDropItem() in AbstractBoat
+    public Item getDropItem() {
+                ^
+  overridden method is final
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:55: error: cannot find symbol
+        LayerDefinition boatLayerDefinition = BoatModel.createBodyModel();
+                                              ^
+  symbol:   variable BoatModel
+  location: class ClientSetupEvents
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:56: error: cannot find symbol
+        LayerDefinition chestBoatLayerDefinition = ChestBoatModel.createBodyModel();
+                                                   ^
+  symbol:   variable ChestBoatModel
+  location: class ClientSetupEvents
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:64: error: cannot find symbol
+        event.registerBlockEntityRenderer(EDBlockEntityTypes.CINNAMON_SIGN.get(), SignRenderer::new);
+                                                                                  ^
+  symbol:   class SignRenderer
+  location: class ClientSetupEvents
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:45: error: method init in class RecipeBookComponent<T> cannot be applied to given types;
+        this.recipeBookComponent.init(this.width, this.height, this.minecraft, this.widthTooNarrow, this.menu);
+                                ^
+  required: int,int,Minecraft,boolean
+  found:    int,int,Minecraft,boolean,JuicerMenu
+  reason: actual and formal argument lists differ in length
+  where T is a type-variable:
+    T extends RecipeBookMenu declared in class RecipeBookComponent
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:70: error: cannot find symbol
+            this.renderBackground(gui, mouseX, mouseY, partialTicks);
+                ^
+  symbol: method renderBackground(GuiGraphicsExtractor,int,int,float)
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:71: error: cannot find symbol
+            this.recipeBookComponent.render(gui, mouseX, mouseY, partialTicks);
+                                    ^
+  symbol:   method render(GuiGraphicsExtractor,int,int,float)
+  location: variable recipeBookComponent of type JuicerRecipeBookComponent
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:73: error: cannot find symbol
+            super.render(gui, mouseX, mouseY, partialTicks);
+                 ^
+  symbol: method render(GuiGraphicsExtractor,int,int,float)
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:74: error: cannot find symbol
+            this.recipeBookComponent.render(gui, mouseX, mouseY, partialTicks);
+                                    ^
+  symbol:   method render(GuiGraphicsExtractor,int,int,float)
+  location: variable recipeBookComponent of type JuicerRecipeBookComponent
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:75: error: cannot find symbol
+            this.recipeBookComponent.renderGhostRecipe(gui, this.leftPos, this.topPos, false, partialTicks);
+                                    ^
+  symbol:   method renderGhostRecipe(GuiGraphicsExtractor,int,int,boolean,float)
+  location: variable recipeBookComponent of type JuicerRecipeBookComponent
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:79: error: cannot find symbol
+        this.recipeBookComponent.renderTooltip(gui, this.leftPos, this.topPos, mouseX, mouseY);
+                                ^
+  symbol:   method renderTooltip(GuiGraphicsExtractor,int,int,int,int)
+  location: variable recipeBookComponent of type JuicerRecipeBookComponent
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:87: error: cannot find symbol
+                tooltip.add(((MutableComponent)drinkStack.getItem().getDescription()).withStyle(drinkStack.getRarity().getStyleModifier()));
+                                                                   ^
+  symbol:   method getDescription()
+  location: class Item
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:89: error: cannot find symbol
+                String container = !containerStack.isEmpty() ? containerStack.getItem().getDescription().getString() : "";
+                                                                                       ^
+  symbol:   method getDescription()
+  location: class Item
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:91: error: cannot find symbol
+                gui.renderComponentTooltip(this.font, tooltip, mouseX, mouseY);
+                   ^
+  symbol:   method renderComponentTooltip(Font,List<Component>,int,int)
+  location: variable gui of type GuiGraphicsExtractor
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:93: error: cannot find symbol
+                gui.renderTooltip(this.font, this.hoveredSlot.getItem(), mouseX, mouseY);
+                   ^
+  symbol:   method renderTooltip(Font,ItemStack,int,int)
+  location: variable gui of type GuiGraphicsExtractor
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:100: error: cannot find symbol
+        RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, 1.0F);
+                    ^
+  symbol:   method setShaderColor(float,float,float,float)
+  location: class RenderSystem
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:113: error: method mouseClicked in class RecipeBookComponent<T> cannot be applied to given types;
+        if (this.recipeBookComponent.mouseClicked(mouseX, mouseY, buttonId)) {
+                                    ^
+  required: MouseButtonEvent,boolean
+  found:    double,double,int
+  reason: actual and formal argument lists differ in length
+  where T is a type-variable:
+    T extends RecipeBookMenu declared in class RecipeBookComponent
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:117: error: method mouseClicked in class AbstractContainerScreen<T> cannot be applied to given types;
+            return this.widthTooNarrow && this.recipeBookComponent.isVisible() || super.mouseClicked(mouseX, mouseY, buttonId);
+                                                                                       ^
+  required: MouseButtonEvent,boolean
+  found:    double,double,int
+  reason: actual and formal argument lists differ in length
+  where T is a type-variable:
+    T extends AbstractContainerMenu declared in class AbstractContainerScreen
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:123: error: method hasClickedOutside in class RecipeBookComponent<T> cannot be applied to given types;
+        return flag && this.recipeBookComponent.hasClickedOutside(mouseX, mouseY, this.leftPos, this.topPos, this.imageWidth, this.imageHeight, buttonIdx);
+                                               ^
+  required: double,double,int,int,int,int
+  found:    double,double,int,int,int,int,int
+  reason: actual and formal argument lists differ in length
+  where T is a type-variable:
+    T extends RecipeBookMenu declared in class RecipeBookComponent
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:27: error: JuicerMenu is not abstract and does not override abstract method fillCraftSlotsStackedContents(StackedItemContents) in RecipeBookMenu
+public class JuicerMenu extends RecipeBookMenu {
+       ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:34: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+    public final ItemStackHandler inventory;
+                 ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:58: warning: [removal] SlotItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+                this.addSlot(new SlotItemHandler(this.inventory, row * 1 + column, inputStartX + column * borderSlotSize, inputStartY + row * borderSlotSize));
+                                 ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:63: warning: [removal] SlotItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+        this.addSlot(new SlotItemHandler(this.inventory, bottle, 86, 55) {
+                         ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:63: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+        this.addSlot(new SlotItemHandler(this.inventory, bottle, 86, 55) {
+                                                                         ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:65: error: cannot find symbol
+                return Pair.of(InventoryMenu.BLOCK_ATLAS, JuicerMenu.EMPTY_CONTAINER_SLOT_BOTTLE);
+                                            ^
+  symbol:   variable BLOCK_ATLAS
+  location: class InventoryMenu
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:155: error: cannot find symbol
+            helper.accountSimpleStack(this.inventory.getStackInSlot(i));
+                  ^
+  symbol:   method accountSimpleStack(ItemStack)
+  location: variable helper of type StackedContents
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:166: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+        return recipe.value().matches(new RecipeWrapper(this.inventory), this.level);
+                                          ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:18: error: JuicerRecipeBookComponent is not abstract and does not override abstract method fillGhostRecipe(GhostSlots,RecipeDisplay,ContextMap) in RecipeBookComponent
+public class JuicerRecipeBookComponent extends RecipeBookComponent {
+       ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:26: error: cannot find symbol
+        this.filterButton.initTextureValues(RECIPE_BOOK_BUTTONS);
+                         ^
+  symbol:   method initTextureValues(WidgetSprites)
+  location: variable filterButton of type CycleButton<Boolean>
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:39: error: cannot find symbol
+        ItemStack resultStack = recipe.value().getResultItem(RegistryAccess.EMPTY);
+                                              ^
+  symbol:   method getResultItem(Frozen)
+  location: interface Recipe<CAP#1>
+  where CAP#1 is a fresh type-variable:
+    CAP#1 extends RecipeInput from capture of ?
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:40: error: cannot find symbol
+        this.ghostRecipe.setRecipe(recipe);
+            ^
+  symbol: variable ghostRecipe
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:42: error: cannot find symbol
+            this.ghostRecipe.addIngredient(Ingredient.of(resultStack.getItemHolder()), slots.get(2).x, slots.get(2).y);
+                ^
+  symbol: variable ghostRecipe
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:42: error: cannot find symbol
+            this.ghostRecipe.addIngredient(Ingredient.of(resultStack.getItemHolder()), slots.get(2).x, slots.get(2).y);
+                                                                    ^
+  symbol:   method getItemHolder()
+  location: variable resultStack of type ItemStack
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:48: error: cannot find symbol
+                this.ghostRecipe.addIngredient(Ingredient.of(containerStack.getItemHolder()), slots.get(3).x, slots.get(3).y);
+                    ^
+  symbol: variable ghostRecipe
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:48: error: cannot find symbol
+                this.ghostRecipe.addIngredient(Ingredient.of(containerStack.getItemHolder()), slots.get(3).x, slots.get(3).y);
+                                                                           ^
+  symbol:   method getItemHolder()
+  location: variable containerStack of type ItemStack
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:52: error: cannot find symbol
+        this.placeRecipe(this.menu.getGridWidth(), this.menu.getGridHeight(), this.menu.getResultSlotIndex(), recipe, recipe.value().getIngredients().iterator(), 0);
+                                  ^
+  symbol:   method getGridWidth()
+  location: variable menu of type T
+  where T is a type-variable:
+    T extends RecipeBookMenu declared in class RecipeBookComponent
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:52: error: cannot find symbol
+        this.placeRecipe(this.menu.getGridWidth(), this.menu.getGridHeight(), this.menu.getResultSlotIndex(), recipe, recipe.value().getIngredients().iterator(), 0);
+                                                            ^
+  symbol:   method getGridHeight()
+  location: variable menu of type T
+  where T is a type-variable:
+    T extends RecipeBookMenu declared in class RecipeBookComponent
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:52: error: cannot find symbol
+        this.placeRecipe(this.menu.getGridWidth(), this.menu.getGridHeight(), this.menu.getResultSlotIndex(), recipe, recipe.value().getIngredients().iterator(), 0);
+                                                                                       ^
+  symbol:   method getResultSlotIndex()
+  location: variable menu of type T
+  where T is a type-variable:
+    T extends RecipeBookMenu declared in class RecipeBookComponent
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:52: error: cannot find symbol
+        this.placeRecipe(this.menu.getGridWidth(), this.menu.getGridHeight(), this.menu.getResultSlotIndex(), recipe, recipe.value().getIngredients().iterator(), 0);
+                                                                                                                                    ^
+  symbol:   method getIngredients()
+  location: interface Recipe<CAP#1>
+  where CAP#1 is a fresh type-variable:
+    CAP#1 extends RecipeInput from capture of ?
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:67: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+   private final ItemStackHandler inventory = this.createHandler();
+                 ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:68: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+   private final IItemHandler inputHandler;
+                 ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:69: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+   private final IItemHandler outputHandler;
+                 ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:76: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+   private final RecipeManager.CachedCheck<RecipeWrapper, JuicerRecipe> quickCheck;
+                                           ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:90: error: cannot find symbol
+      event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, EDBlockEntityTypes.JUICER.get(), (be, context) -> context == Direction.UP ? be.inputHandler: be.outputHandler);
+                                            ^
+  symbol:   variable ItemHandler
+  location: class Capabilities
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:110: error: cannot find symbol
+      super.loadAdditional(compound, registries);
+                           ^
+  symbol:   variable compound
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:110: error: cannot find symbol
+      super.loadAdditional(compound, registries);
+                                     ^
+  symbol:   variable registries
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:111: error: cannot find symbol
+      this.inventory.deserializeNBT(registries, compound.getCompound("Inventory"));
+                                    ^
+  symbol:   variable registries
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:111: error: cannot find symbol
+      this.inventory.deserializeNBT(registries, compound.getCompound("Inventory"));
+                                                ^
+  symbol:   variable compound
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:112: error: cannot find symbol
+      this.juiceTime = compound.getInt("JuiceTime");
+                       ^
+  symbol:   variable compound
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:113: error: cannot find symbol
+      this.juiceTimeTotal = compound.getInt("JuiceTimeTotal");
+                            ^
+  symbol:   variable compound
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:114: error: cannot find symbol
+      this.containerStack = ItemStack.parseOptional(registries, compound.getCompound("Container"));
+                                                    ^
+  symbol:   variable registries
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:114: error: cannot find symbol
+      this.containerStack = ItemStack.parseOptional(registries, compound.getCompound("Container"));
+                                                                ^
+  symbol:   variable compound
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:115: error: cannot find symbol
+      if (compound.contains("CustomName")) {
+          ^
+  symbol:   variable compound
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:116: error: cannot find symbol
+         this.customName = Serializer.fromJson(compound.getString("CustomName"), registries);
+                                                                                 ^
+  symbol:   variable registries
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:116: error: cannot find symbol
+         this.customName = Serializer.fromJson(compound.getString("CustomName"), registries);
+                           ^
+  symbol:   variable Serializer
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:116: error: cannot find symbol
+         this.customName = Serializer.fromJson(compound.getString("CustomName"), registries);
+                                               ^
+  symbol:   variable compound
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:119: error: cannot find symbol
+      CompoundTag compoundRecipes = compound.getCompound("RecipesUsed");
+                                    ^
+  symbol:   variable compound
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:124: error: no suitable method found for put(Identifier,Optional<Integer>)
+         this.usedRecipeTracker.put(Identifier.parse(key), compoundRecipes.getInt(key));
+                               ^
+    method Object2IntMap.put(Identifier,Integer) is not applicable
+      (argument mismatch; Optional<Integer> cannot be converted to Integer)
+    method Object2IntOpenHashMap.put(Identifier,int) is not applicable
+      (argument mismatch; Optional<Integer> cannot be converted to int)
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:130: error: cannot find symbol
+      super.saveAdditional(compound, registries);
+                           ^
+  symbol:   variable compound
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:130: error: cannot find symbol
+      super.saveAdditional(compound, registries);
+                                     ^
+  symbol:   variable registries
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:131: error: cannot find symbol
+      compound.putInt("JuiceTime", this.juiceTime);
+      ^
+  symbol:   variable compound
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:132: error: cannot find symbol
+      compound.putInt("JuiceTimeTotal", this.juiceTime);
+      ^
+  symbol:   variable compound
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:133: error: cannot find symbol
+      compound.put("Container", this.containerStack.saveOptional(registries));
+      ^
+  symbol:   variable compound
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:133: error: cannot find symbol
+      compound.put("Container", this.containerStack.saveOptional(registries));
+                                                                 ^
+  symbol:   variable registries
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:135: error: cannot find symbol
+         compound.putString("CustomName", Serializer.toJson(this.customName, registries));
+         ^
+  symbol:   variable compound
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:135: error: cannot find symbol
+         compound.putString("CustomName", Serializer.toJson(this.customName, registries));
+                                                                             ^
+  symbol:   variable registries
+  location: class JuicerBlockEntity
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:157: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+         ItemStackHandler drops = new ItemStackHandler(5);
+         ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:157: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+         ItemStackHandler drops = new ItemStackHandler(5);
+                                      ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:182: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+         Optional<RecipeHolder<JuicerRecipe>> recipe = juicer.getMatchingRecipe(new RecipeWrapper(juicer.inventory));
+                                                                                    ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:212: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+   private Optional<RecipeHolder<JuicerRecipe>> getMatchingRecipe(RecipeWrapper inventoryWrapper) {
+                                                                  ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:237: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+         ItemStack resultStack = recipe.assemble(new RecipeWrapper(this.inventory), this.level.registryAccess());
+                                                     ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:268: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+            ItemStack resultStack = (recipe.value()).assemble(new RecipeWrapper(this.inventory), this.level.registryAccess());
+                                                                  ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:345: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+   public ItemStackHandler getInventory() {
+          ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:463: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+   private ItemStackHandler createHandler() {
+           ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:464: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+      return new ItemStackHandler(9) {
+                 ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/crafting/JuicerRecipe.java:23: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+public class JuicerRecipe implements Recipe<RecipeWrapper> {
+                                            ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/crafting/JuicerRecipe.java:76: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+   public ItemStack assemble(RecipeWrapper inv, HolderLookup.Provider provider) {
+                             ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/crafting/JuicerRecipe.java:88: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+   public boolean matches(RecipeWrapper inv, Level level) {
+                          ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerDrinkSlot.java:11: warning: [removal] SlotItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+public class JuicerDrinkSlot extends SlotItemHandler {
+                                     ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerDrinkSlot.java:12: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+    public JuicerDrinkSlot(IItemHandler inventoryIn, int index, int xPosition, int yPosition) {
+                           ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerResultSlot.java:13: warning: [removal] SlotItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+public class JuicerResultSlot extends SlotItemHandler {
+                                      ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerResultSlot.java:18: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+    public JuicerResultSlot(Player player, JuicerBlockEntity tile, IItemHandler inventoryIn, int index, int xPosition, int yPosition) {
+                                                                   ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:10: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+public class JuicerItemHandler implements IItemHandler {
+                                          ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:22: warning: [removal] isItemValid(int,ItemStack) in IItemHandler has been deprecated and marked for removal
+    public boolean isItemValid(int slot, @Nonnull ItemStack stack) {
+                   ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:53: warning: [removal] getSlotLimit(int) in IItemHandler has been deprecated and marked for removal
+    public int getSlotLimit(int slot) {
+               ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:45: warning: [removal] extractItem(int,int,boolean) in IItemHandler has been deprecated and marked for removal
+    public ItemStack extractItem(int slot, int amount, boolean simulate) {
+                     ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:36: warning: [removal] insertItem(int,ItemStack,boolean) in IItemHandler has been deprecated and marked for removal
+    public ItemStack insertItem(int slot, @Nonnull ItemStack stack, boolean simulate) {
+                     ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:31: warning: [removal] getStackInSlot(int) in IItemHandler has been deprecated and marked for removal
+    public ItemStack getStackInSlot(int slot) {
+                     ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:26: warning: [removal] getSlots() in IItemHandler has been deprecated and marked for removal
+    public int getSlots() {
+               ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:14: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+    private final IItemHandler itemHandler;
+                  ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:17: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+    public JuicerItemHandler(IItemHandler itemHandler, @Nullable Direction side) {
+                             ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:23: warning: [removal] isItemValid(int,ItemStack) in IItemHandler has been deprecated and marked for removal
+        return this.itemHandler.isItemValid(slot, stack);
+                               ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:27: warning: [removal] getSlots() in IItemHandler has been deprecated and marked for removal
+        return this.itemHandler.getSlots();
+                               ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:32: warning: [removal] getStackInSlot(int) in IItemHandler has been deprecated and marked for removal
+        return this.itemHandler.getStackInSlot(slot);
+                               ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:38: warning: [removal] insertItem(int,ItemStack,boolean) in IItemHandler has been deprecated and marked for removal
+            return slot == 3 ? this.itemHandler.insertItem(slot, stack, simulate) : stack;
+                                               ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:40: warning: [removal] insertItem(int,ItemStack,boolean) in IItemHandler has been deprecated and marked for removal
+            return slot < 2 ? this.itemHandler.insertItem(slot, stack, simulate) : stack;
+                                              ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:47: warning: [removal] extractItem(int,int,boolean) in IItemHandler has been deprecated and marked for removal
+            return slot == 4 ? this.itemHandler.extractItem(slot, amount, simulate) : ItemStack.EMPTY;
+                                               ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:49: warning: [removal] extractItem(int,int,boolean) in IItemHandler has been deprecated and marked for removal
+            return slot < 2 ? this.itemHandler.extractItem(slot, amount, simulate) : ItemStack.EMPTY;
+                                              ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:54: warning: [removal] getSlotLimit(int) in IItemHandler has been deprecated and marked for removal
+        return this.itemHandler.getSlotLimit(slot);
+                               ^
+/root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/JuicerBlock.java:160: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+            ItemStackHandler inventory = ((JuicerBlockEntity)tileEntity).getInventory();
+            ^
+Note: /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/loot/EDTableLootModifier.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+100 errors
+43 warnings
+
+[Incubating] Problems report is available at: file:///root/home/forks/worktrees/expanded-delight-26.1.2/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/entity/CinnamonBoat.java:24: error: constructor Boat in class Boat cannot be applied to given types;
+          super(entityType, level);
+          ^
+    required: EntityType<? extends Boat>,Level,Supplier<Item>
+    found:    EntityType<CAP#1>,Level
+    reason: actual and formal argument lists differ in length
+    where CAP#1 is a fresh type-variable:
+      CAP#1 extends Boat from capture of ? extends Boat
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/entity/CinnamonBoat.java:45: error: method contains in class CompoundTag cannot be applied to given types;
+          if (compound.contains("Type", 8)) {
+                      ^
+    required: String
+    found:    String,int
+    reason: actual and formal argument lists differ in length
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:45: error: method init in class RecipeBookComponent<T> cannot be applied to given types;
+          this.recipeBookComponent.init(this.width, this.height, this.minecraft, this.widthTooNarrow, this.menu);
+                                  ^
+    required: int,int,Minecraft,boolean
+    found:    int,int,Minecraft,boolean,JuicerMenu
+    reason: actual and formal argument lists differ in length
+    where T is a type-variable:
+      T extends RecipeBookMenu declared in class RecipeBookComponent
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:113: error: method mouseClicked in class RecipeBookComponent<T> cannot be applied to given types;
+          if (this.recipeBookComponent.mouseClicked(mouseX, mouseY, buttonId)) {
+                                      ^
+    required: MouseButtonEvent,boolean
+    found:    double,double,int
+    reason: actual and formal argument lists differ in length
+    where T is a type-variable:
+      T extends RecipeBookMenu declared in class RecipeBookComponent
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:117: error: method mouseClicked in class AbstractContainerScreen<T> cannot be applied to given types;
+              return this.widthTooNarrow && this.recipeBookComponent.isVisible() || super.mouseClicked(mouseX, mouseY, buttonId);
+                                                                                         ^
+    required: MouseButtonEvent,boolean
+    found:    double,double,int
+    reason: actual and formal argument lists differ in length
+    where T is a type-variable:
+      T extends AbstractContainerMenu declared in class AbstractContainerScreen
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:123: error: method hasClickedOutside in class RecipeBookComponent<T> cannot be applied to given types;
+          return flag && this.recipeBookComponent.hasClickedOutside(mouseX, mouseY, this.leftPos, this.topPos, this.imageWidth, this.imageHeight, buttonIdx);
+                                                 ^
+    required: double,double,int,int,int,int
+    found:    double,double,int,int,int,int,int
+    reason: actual and formal argument lists differ in length
+    where T is a type-variable:
+      T extends RecipeBookMenu declared in class RecipeBookComponent
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:124: error: no suitable method found for put(Identifier,Optional<Integer>)
+           this.usedRecipeTracker.put(Identifier.parse(key), compoundRecipes.getInt(key));
+                                 ^
+      method Object2IntMap.put(Identifier,Integer) is not applicable
+        (argument mismatch; Optional<Integer> cannot be converted to Integer)
+      method Object2IntOpenHashMap.put(Identifier,int) is not applicable
+        (argument mismatch; Optional<Integer> cannot be converted to int)
+  Note: Recompile with -Xlint:deprecation for details.
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/renderer/CinnamonBoatRenderer.java:20: error: cannot find symbol
+      private final Map<CinnamonBoat.Type, Pair<Identifier, ListModel<Boat>>> boatResources;
+                                                            ^
+    symbol:   class ListModel
+    location: class CinnamonBoatRenderer
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/renderer/CinnamonBoatRenderer.java:33: error: cannot find symbol
+      private BoatModel createBoatModel(EntityRendererProvider.Context context, CinnamonBoat.Type type, boolean hasChest) {
+              ^
+    symbol:   class BoatModel
+    location: class CinnamonBoatRenderer
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/renderer/CinnamonBoatRenderer.java:51: error: cannot find symbol
+      public Pair<Identifier, ListModel<Boat>> getModelWithLocation(Boat boat) {
+                              ^
+    symbol:   class ListModel
+    location: class CinnamonBoatRenderer
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:11: error: cannot find symbol
+  import net.minecraft.client.model.BoatModel;
+                                   ^
+    symbol:   class BoatModel
+    location: package net.minecraft.client.model
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:12: error: cannot find symbol
+  import net.minecraft.client.model.ChestBoatModel;
+                                   ^
+    symbol:   class ChestBoatModel
+    location: package net.minecraft.client.model
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:15: error: cannot find symbol
+  import net.minecraft.client.renderer.blockentity.SignRenderer;
+                                                  ^
+    symbol:   class SignRenderer
+    location: package net.minecraft.client.renderer.blockentity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:27: error: cannot find symbol
+  import net.neoforged.neoforge.client.event.RegisterRecipeBookCategoriesEvent;
+                                            ^
+    symbol:   class RegisterRecipeBookCategoriesEvent
+    location: package net.neoforged.neoforge.client.event
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:40: error: cannot find symbol
+      public static void registerRecipeBookCategories(RegisterRecipeBookCategoriesEvent event) {
+                                                      ^
+    symbol:   class RegisterRecipeBookCategoriesEvent
+    location: class ClientSetupEvents
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:19: error: cannot find symbol
+  import net.minecraft.world.inventory.ClickType;
+                                      ^
+    symbol:   class ClickType
+    location: package net.minecraft.world.inventory
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:126: error: cannot find symbol
+      protected void slotClicked(Slot slot, int mouseX, int mouseY, ClickType clickType) {
+                                                                    ^
+    symbol:   class ClickType
+    location: class JuicerScreen
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:23: error: cannot find symbol
+  import net.minecraft.network.chat.Component.Serializer;
+                                             ^
+    symbol:   class Serializer
+    location: interface Component
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:443: error: cannot find symbol
+     protected void applyImplicitComponents(BlockEntity.DataComponentInput componentInput) {
+                                                       ^
+    symbol:   class DataComponentInput
+    location: class BlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/recipebook/RecipeCategories.java:6: error: cannot find symbol
+  import net.minecraft.client.RecipeBookType;
+                             ^
+    symbol:   class RecipeBookType
+    location: package net.minecraft.client
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/recipebook/RecipeCategories.java:9: error: cannot find symbol
+  import net.neoforged.neoforge.client.event.RegisterRecipeBookCategoriesEvent;
+                                            ^
+    symbol:   class RegisterRecipeBookCategoriesEvent
+    location: package net.neoforged.neoforge.client.event
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/recipebook/RecipeCategories.java:20: error: cannot find symbol
+      public static void init(RegisterRecipeBookCategoriesEvent event) {
+                              ^
+    symbol:   class RegisterRecipeBookCategoriesEvent
+    location: class RecipeCategories
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/item/CinnamonBoatItem.java:8: error: cannot find symbol
+  import net.minecraft.world.InteractionResultHolder;
+                            ^
+    symbol:   class InteractionResultHolder
+    location: package net.minecraft.world
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/item/CinnamonBoatItem.java:38: error: cannot find symbol
+      public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
+             ^
+    symbol:   class InteractionResultHolder
+    location: class CinnamonBoatItem
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/item/LilypadCropItem.java:8: error: cannot find symbol
+  import net.minecraft.world.InteractionResultHolder;
+                            ^
+    symbol:   class InteractionResultHolder
+    location: package net.minecraft.world
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/item/LilypadCropItem.java:28: error: cannot find symbol
+      public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
+             ^
+    symbol:   class InteractionResultHolder
+    location: class LilypadCropItem
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:8: error: cannot find symbol
+  import net.minecraft.world.entity.npc.VillagerProfession;
+                                       ^
+    symbol:   class VillagerProfession
+    location: package net.minecraft.world.entity.npc
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:9: error: cannot find symbol
+  import net.minecraft.world.entity.npc.VillagerTrades;
+                                       ^
+    symbol:   class VillagerTrades
+    location: package net.minecraft.world.entity.npc
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:15: error: cannot find symbol
+  import net.neoforged.neoforge.common.BasicItemListing;
+                                      ^
+    symbol:   class BasicItemListing
+    location: package net.neoforged.neoforge.common
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:16: error: cannot find symbol
+  import net.neoforged.neoforge.event.village.VillagerTradesEvent;
+                                             ^
+    symbol:   class VillagerTradesEvent
+    location: package net.neoforged.neoforge.event.village
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:17: error: cannot find symbol
+  import net.neoforged.neoforge.event.village.WandererTradesEvent;
+                                             ^
+    symbol:   class WandererTradesEvent
+    location: package net.neoforged.neoforge.event.village
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:32: error: cannot find symbol
+      public static void onVillagerTrades(VillagerTradesEvent event) {
+                                          ^
+    symbol:   class VillagerTradesEvent
+    location: class EDVillagerEvents
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:47: error: cannot find symbol
+      public static void onWandererTrades(WandererTradesEvent event) {
+                                          ^
+    symbol:   class WandererTradesEvent
+    location: class EDVillagerEvents
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:55: error: cannot find symbol
+      public static BasicItemListing emeraldForItemsTrade(ItemLike item, int count, int maxTrades, int xp) {
+                    ^
+    symbol:   class BasicItemListing
+    location: class EDVillagerEvents
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/event/EDVillagerEvents.java:59: error: cannot find symbol
+      public static BasicItemListing itemForEmeraldTrade(ItemLike item, int count, int maxTrades, int xp) {
+                    ^
+    symbol:   class BasicItemListing
+    location: class EDVillagerEvents
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/JuicerBlock.java:43: error: cannot find symbol
+      public static final DirectionProperty FACING;
+                          ^
+    symbol:   class DirectionProperty
+    location: class JuicerBlock
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/EnumParameters.java:4: error: cannot find symbol
+  import net.minecraft.client.RecipeBookType;
+                             ^
+    symbol:   class RecipeBookType
+    location: package net.minecraft.client
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/EnumParameters.java:13: error: cannot find symbol
+      public static final EnumProxy<RecipeBookType> PROXY_JUICING_SEARCH = new EnumProxy<>(
+                                    ^
+    symbol:   class RecipeBookType
+    location: class EnumParameters
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/EnumParameters.java:16: error: cannot find symbol
+      public static final EnumProxy<RecipeBookType> PROXY_JUICING_DRINKS = new EnumProxy<>(
+                                    ^
+    symbol:   class RecipeBookType
+    location: class EnumParameters
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/EnumParameters.java:19: error: cannot find symbol
+      public static final EnumProxy<RecipeBookType> PROXY_JUICING_MISC = new EnumProxy<>(
+                                    ^
+    symbol:   class RecipeBookType
+    location: class EnumParameters
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/EDConfig.java:11: error: cannot find symbol
+  @EventBusSubscriber(modid = ExpandedDelight.MODID, bus = EventBusSubscriber.Bus.MOD)
+                                                                             ^
+    symbol:   variable Bus
+    location: @interface EventBusSubscriber
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/renderer/CinnamonBoatRenderer.java:36: error: cannot find symbol
+          return hasChest ? new ChestBoatModel(baked) : new BoatModel(baked);
+                                ^
+    symbol:   class ChestBoatModel
+    location: class CinnamonBoatRenderer
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/renderer/CinnamonBoatRenderer.java:36: error: cannot find symbol
+          return hasChest ? new ChestBoatModel(baked) : new BoatModel(baked);
+                                                            ^
+    symbol:   class BoatModel
+    location: class CinnamonBoatRenderer
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:55: error: cannot find symbol
+          LayerDefinition boatLayerDefinition = BoatModel.createBodyModel();
+                                                ^
+    symbol:   variable BoatModel
+    location: class ClientSetupEvents
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:56: error: cannot find symbol
+          LayerDefinition chestBoatLayerDefinition = ChestBoatModel.createBodyModel();
+                                                     ^
+    symbol:   variable ChestBoatModel
+    location: class ClientSetupEvents
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/event/ClientSetupEvents.java:64: error: cannot find symbol
+          event.registerBlockEntityRenderer(EDBlockEntityTypes.CINNAMON_SIGN.get(), SignRenderer::new);
+                                                                                    ^
+    symbol:   class SignRenderer
+    location: class ClientSetupEvents
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:65: error: cannot find symbol
+                  return Pair.of(InventoryMenu.BLOCK_ATLAS, JuicerMenu.EMPTY_CONTAINER_SLOT_BOTTLE);
+                                              ^
+    symbol:   variable BLOCK_ATLAS
+    location: class InventoryMenu
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:90: error: cannot find symbol
+        event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, EDBlockEntityTypes.JUICER.get(), (be, context) -> context == Direction.UP ? be.inputHandler: be.outputHandler);
+                                              ^
+    symbol:   variable ItemHandler
+    location: class Capabilities
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:110: error: cannot find symbol
+        super.loadAdditional(compound, registries);
+                             ^
+    symbol:   variable compound
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:110: error: cannot find symbol
+        super.loadAdditional(compound, registries);
+                                       ^
+    symbol:   variable registries
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:111: error: cannot find symbol
+        this.inventory.deserializeNBT(registries, compound.getCompound("Inventory"));
+                                      ^
+    symbol:   variable registries
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:111: error: cannot find symbol
+        this.inventory.deserializeNBT(registries, compound.getCompound("Inventory"));
+                                                  ^
+    symbol:   variable compound
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:112: error: cannot find symbol
+        this.juiceTime = compound.getInt("JuiceTime");
+                         ^
+    symbol:   variable compound
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:113: error: cannot find symbol
+        this.juiceTimeTotal = compound.getInt("JuiceTimeTotal");
+                              ^
+    symbol:   variable compound
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:114: error: cannot find symbol
+        this.containerStack = ItemStack.parseOptional(registries, compound.getCompound("Container"));
+                                                      ^
+    symbol:   variable registries
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:114: error: cannot find symbol
+        this.containerStack = ItemStack.parseOptional(registries, compound.getCompound("Container"));
+                                                                  ^
+    symbol:   variable compound
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:115: error: cannot find symbol
+        if (compound.contains("CustomName")) {
+            ^
+    symbol:   variable compound
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:116: error: cannot find symbol
+           this.customName = Serializer.fromJson(compound.getString("CustomName"), registries);
+                                                                                   ^
+    symbol:   variable registries
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:116: error: cannot find symbol
+           this.customName = Serializer.fromJson(compound.getString("CustomName"), registries);
+                             ^
+    symbol:   variable Serializer
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:116: error: cannot find symbol
+           this.customName = Serializer.fromJson(compound.getString("CustomName"), registries);
+                                                 ^
+    symbol:   variable compound
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:119: error: cannot find symbol
+        CompoundTag compoundRecipes = compound.getCompound("RecipesUsed");
+                                      ^
+    symbol:   variable compound
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:130: error: cannot find symbol
+        super.saveAdditional(compound, registries);
+                             ^
+    symbol:   variable compound
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:130: error: cannot find symbol
+        super.saveAdditional(compound, registries);
+                                       ^
+    symbol:   variable registries
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:131: error: cannot find symbol
+        compound.putInt("JuiceTime", this.juiceTime);
+        ^
+    symbol:   variable compound
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:132: error: cannot find symbol
+        compound.putInt("JuiceTimeTotal", this.juiceTime);
+        ^
+    symbol:   variable compound
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:133: error: cannot find symbol
+        compound.put("Container", this.containerStack.saveOptional(registries));
+        ^
+    symbol:   variable compound
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:133: error: cannot find symbol
+        compound.put("Container", this.containerStack.saveOptional(registries));
+                                                                   ^
+    symbol:   variable registries
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:135: error: cannot find symbol
+           compound.putString("CustomName", Serializer.toJson(this.customName, registries));
+           ^
+    symbol:   variable compound
+    location: class JuicerBlockEntity
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:135: error: cannot find symbol
+           compound.putString("CustomName", Serializer.toJson(this.customName, registries));
+                                                                               ^
+    symbol:   variable registries
+    location: class JuicerBlockEntity
+  Note: Recompile with -Xlint:unchecked for details.
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:34: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+      public final ItemStackHandler inventory;
+                   ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:58: warning: [removal] SlotItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+                  this.addSlot(new SlotItemHandler(this.inventory, row * 1 + column, inputStartX + column * borderSlotSize, inputStartY + row * borderSlotSize));
+                                   ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:63: warning: [removal] SlotItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+          this.addSlot(new SlotItemHandler(this.inventory, bottle, 86, 55) {
+                           ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:63: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+          this.addSlot(new SlotItemHandler(this.inventory, bottle, 86, 55) {
+                                                                           ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:166: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+          return recipe.value().matches(new RecipeWrapper(this.inventory), this.level);
+                                            ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:67: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+     private final ItemStackHandler inventory = this.createHandler();
+                   ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:68: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+     private final IItemHandler inputHandler;
+                   ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:69: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+     private final IItemHandler outputHandler;
+                   ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:76: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+     private final RecipeManager.CachedCheck<RecipeWrapper, JuicerRecipe> quickCheck;
+                                             ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:157: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+           ItemStackHandler drops = new ItemStackHandler(5);
+           ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:157: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+           ItemStackHandler drops = new ItemStackHandler(5);
+                                        ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:182: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+           Optional<RecipeHolder<JuicerRecipe>> recipe = juicer.getMatchingRecipe(new RecipeWrapper(juicer.inventory));
+                                                                                      ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:212: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+     private Optional<RecipeHolder<JuicerRecipe>> getMatchingRecipe(RecipeWrapper inventoryWrapper) {
+                                                                    ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:237: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+           ItemStack resultStack = recipe.assemble(new RecipeWrapper(this.inventory), this.level.registryAccess());
+                                                       ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:268: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+              ItemStack resultStack = (recipe.value()).assemble(new RecipeWrapper(this.inventory), this.level.registryAccess());
+                                                                    ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:345: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+     public ItemStackHandler getInventory() {
+            ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:463: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+     private ItemStackHandler createHandler() {
+             ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/JuicerBlockEntity.java:464: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+        return new ItemStackHandler(9) {
+                   ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/crafting/JuicerRecipe.java:23: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+  public class JuicerRecipe implements Recipe<RecipeWrapper> {
+                                              ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/crafting/JuicerRecipe.java:76: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+     public ItemStack assemble(RecipeWrapper inv, HolderLookup.Provider provider) {
+                               ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/crafting/JuicerRecipe.java:88: warning: [removal] RecipeWrapper in net.neoforged.neoforge.items.wrapper has been deprecated and marked for removal
+     public boolean matches(RecipeWrapper inv, Level level) {
+                            ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerDrinkSlot.java:11: warning: [removal] SlotItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+  public class JuicerDrinkSlot extends SlotItemHandler {
+                                       ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerDrinkSlot.java:12: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+      public JuicerDrinkSlot(IItemHandler inventoryIn, int index, int xPosition, int yPosition) {
+                             ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerResultSlot.java:13: warning: [removal] SlotItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+  public class JuicerResultSlot extends SlotItemHandler {
+                                        ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerResultSlot.java:18: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+      public JuicerResultSlot(Player player, JuicerBlockEntity tile, IItemHandler inventoryIn, int index, int xPosition, int yPosition) {
+                                                                     ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:10: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+  public class JuicerItemHandler implements IItemHandler {
+                                            ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:22: warning: [removal] isItemValid(int,ItemStack) in IItemHandler has been deprecated and marked for removal
+      public boolean isItemValid(int slot, @Nonnull ItemStack stack) {
+                     ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:53: warning: [removal] getSlotLimit(int) in IItemHandler has been deprecated and marked for removal
+      public int getSlotLimit(int slot) {
+                 ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:45: warning: [removal] extractItem(int,int,boolean) in IItemHandler has been deprecated and marked for removal
+      public ItemStack extractItem(int slot, int amount, boolean simulate) {
+                       ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:36: warning: [removal] insertItem(int,ItemStack,boolean) in IItemHandler has been deprecated and marked for removal
+      public ItemStack insertItem(int slot, @Nonnull ItemStack stack, boolean simulate) {
+                       ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:31: warning: [removal] getStackInSlot(int) in IItemHandler has been deprecated and marked for removal
+      public ItemStack getStackInSlot(int slot) {
+                       ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:26: warning: [removal] getSlots() in IItemHandler has been deprecated and marked for removal
+      public int getSlots() {
+                 ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:14: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+      private final IItemHandler itemHandler;
+                    ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:17: warning: [removal] IItemHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+      public JuicerItemHandler(IItemHandler itemHandler, @Nullable Direction side) {
+                               ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:23: warning: [removal] isItemValid(int,ItemStack) in IItemHandler has been deprecated and marked for removal
+          return this.itemHandler.isItemValid(slot, stack);
+                                 ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:27: warning: [removal] getSlots() in IItemHandler has been deprecated and marked for removal
+          return this.itemHandler.getSlots();
+                                 ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:32: warning: [removal] getStackInSlot(int) in IItemHandler has been deprecated and marked for removal
+          return this.itemHandler.getStackInSlot(slot);
+                                 ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:38: warning: [removal] insertItem(int,ItemStack,boolean) in IItemHandler has been deprecated and marked for removal
+              return slot == 3 ? this.itemHandler.insertItem(slot, stack, simulate) : stack;
+                                                 ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:40: warning: [removal] insertItem(int,ItemStack,boolean) in IItemHandler has been deprecated and marked for removal
+              return slot < 2 ? this.itemHandler.insertItem(slot, stack, simulate) : stack;
+                                                ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:47: warning: [removal] extractItem(int,int,boolean) in IItemHandler has been deprecated and marked for removal
+              return slot == 4 ? this.itemHandler.extractItem(slot, amount, simulate) : ItemStack.EMPTY;
+                                                 ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:49: warning: [removal] extractItem(int,int,boolean) in IItemHandler has been deprecated and marked for removal
+              return slot < 2 ? this.itemHandler.extractItem(slot, amount, simulate) : ItemStack.EMPTY;
+                                                ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/inventory/JuicerItemHandler.java:54: warning: [removal] getSlotLimit(int) in IItemHandler has been deprecated and marked for removal
+          return this.itemHandler.getSlotLimit(slot);
+                                 ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/JuicerBlock.java:160: warning: [removal] ItemStackHandler in net.neoforged.neoforge.items has been deprecated and marked for removal
+              ItemStackHandler inventory = ((JuicerBlockEntity)tileEntity).getInventory();
+              ^
+  Note: Some input files use unchecked or unsafe operations.
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/EDConfig.java:11: error: cannot find symbol
+  @EventBusSubscriber(modid = ExpandedDelight.MODID, bus = EventBusSubscriber.Bus.MOD)
+                                                     ^
+    symbol:   method bus()
+    location: @interface EventBusSubscriber
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:71: error: cannot find symbol
+              this.recipeBookComponent.render(gui, mouseX, mouseY, partialTicks);
+                                      ^
+    symbol:   method render(GuiGraphicsExtractor,int,int,float)
+    location: variable recipeBookComponent of type JuicerRecipeBookComponent
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:74: error: cannot find symbol
+              this.recipeBookComponent.render(gui, mouseX, mouseY, partialTicks);
+                                      ^
+    symbol:   method render(GuiGraphicsExtractor,int,int,float)
+    location: variable recipeBookComponent of type JuicerRecipeBookComponent
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:75: error: cannot find symbol
+              this.recipeBookComponent.renderGhostRecipe(gui, this.leftPos, this.topPos, false, partialTicks);
+                                      ^
+    symbol:   method renderGhostRecipe(GuiGraphicsExtractor,int,int,boolean,float)
+    location: variable recipeBookComponent of type JuicerRecipeBookComponent
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:79: error: cannot find symbol
+          this.recipeBookComponent.renderTooltip(gui, this.leftPos, this.topPos, mouseX, mouseY);
+                                  ^
+    symbol:   method renderTooltip(GuiGraphicsExtractor,int,int,int,int)
+    location: variable recipeBookComponent of type JuicerRecipeBookComponent
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:87: error: cannot find symbol
+                  tooltip.add(((MutableComponent)drinkStack.getItem().getDescription()).withStyle(drinkStack.getRarity().getStyleModifier()));
+                                                                     ^
+    symbol:   method getDescription()
+    location: class Item
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:89: error: cannot find symbol
+                  String container = !containerStack.isEmpty() ? containerStack.getItem().getDescription().getString() : "";
+                                                                                         ^
+    symbol:   method getDescription()
+    location: class Item
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:91: error: cannot find symbol
+                  gui.renderComponentTooltip(this.font, tooltip, mouseX, mouseY);
+                     ^
+    symbol:   method renderComponentTooltip(Font,List<Component>,int,int)
+    location: variable gui of type GuiGraphicsExtractor
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:93: error: cannot find symbol
+                  gui.renderTooltip(this.font, this.hoveredSlot.getItem(), mouseX, mouseY);
+                     ^
+    symbol:   method renderTooltip(Font,ItemStack,int,int)
+    location: variable gui of type GuiGraphicsExtractor
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:100: error: cannot find symbol
+          RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, 1.0F);
+                      ^
+    symbol:   method setShaderColor(float,float,float,float)
+    location: class RenderSystem
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:155: error: cannot find symbol
+              helper.accountSimpleStack(this.inventory.getStackInSlot(i));
+                    ^
+    symbol:   method accountSimpleStack(ItemStack)
+    location: variable helper of type StackedContents
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:26: error: cannot find symbol
+          this.filterButton.initTextureValues(RECIPE_BOOK_BUTTONS);
+                           ^
+    symbol:   method initTextureValues(WidgetSprites)
+    location: variable filterButton of type CycleButton<Boolean>
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:39: error: cannot find symbol
+          ItemStack resultStack = recipe.value().getResultItem(RegistryAccess.EMPTY);
+                                                ^
+    symbol:   method getResultItem(Frozen)
+    location: interface Recipe<CAP#1>
+    where CAP#1 is a fresh type-variable:
+      CAP#1 extends RecipeInput from capture of ?
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:42: error: cannot find symbol
+              this.ghostRecipe.addIngredient(Ingredient.of(resultStack.getItemHolder()), slots.get(2).x, slots.get(2).y);
+                                                                      ^
+    symbol:   method getItemHolder()
+    location: variable resultStack of type ItemStack
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:48: error: cannot find symbol
+                  this.ghostRecipe.addIngredient(Ingredient.of(containerStack.getItemHolder()), slots.get(3).x, slots.get(3).y);
+                                                                             ^
+    symbol:   method getItemHolder()
+    location: variable containerStack of type ItemStack
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:52: error: cannot find symbol
+          this.placeRecipe(this.menu.getGridWidth(), this.menu.getGridHeight(), this.menu.getResultSlotIndex(), recipe, recipe.value().getIngredients().iterator(), 0);
+                                    ^
+    symbol:   method getGridWidth()
+    location: variable menu of type T
+    where T is a type-variable:
+      T extends RecipeBookMenu declared in class RecipeBookComponent
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:52: error: cannot find symbol
+          this.placeRecipe(this.menu.getGridWidth(), this.menu.getGridHeight(), this.menu.getResultSlotIndex(), recipe, recipe.value().getIngredients().iterator(), 0);
+                                                              ^
+    symbol:   method getGridHeight()
+    location: variable menu of type T
+    where T is a type-variable:
+      T extends RecipeBookMenu declared in class RecipeBookComponent
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:52: error: cannot find symbol
+          this.placeRecipe(this.menu.getGridWidth(), this.menu.getGridHeight(), this.menu.getResultSlotIndex(), recipe, recipe.value().getIngredients().iterator(), 0);
+                                                                                         ^
+    symbol:   method getResultSlotIndex()
+    location: variable menu of type T
+    where T is a type-variable:
+      T extends RecipeBookMenu declared in class RecipeBookComponent
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:52: error: cannot find symbol
+          this.placeRecipe(this.menu.getGridWidth(), this.menu.getGridHeight(), this.menu.getResultSlotIndex(), recipe, recipe.value().getIngredients().iterator(), 0);
+                                                                                                                                      ^
+    symbol:   method getIngredients()
+    location: interface Recipe<CAP#1>
+    where CAP#1 is a fresh type-variable:
+      CAP#1 extends RecipeInput from capture of ?
+  Note: /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/loot/EDTableLootModifier.java uses or overrides a deprecated API.
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/entity/CinnamonBoat.java:50: error: getDropItem() in CinnamonBoat cannot override getDropItem() in AbstractBoat
+      public Item getDropItem() {
+                  ^
+    overridden method is final
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:70: error: cannot find symbol
+              this.renderBackground(gui, mouseX, mouseY, partialTicks);
+                  ^
+    symbol: method renderBackground(GuiGraphicsExtractor,int,int,float)
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerScreen.java:73: error: cannot find symbol
+              super.render(gui, mouseX, mouseY, partialTicks);
+                   ^
+    symbol: method render(GuiGraphicsExtractor,int,int,float)
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/block/entity/container/JuicerMenu.java:27: error: JuicerMenu is not abstract and does not override abstract method fillCraftSlotsStackedContents(StackedItemContents) in RecipeBookMenu
+  public class JuicerMenu extends RecipeBookMenu {
+         ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:18: error: JuicerRecipeBookComponent is not abstract and does not override abstract method fillGhostRecipe(GhostSlots,RecipeDisplay,ContextMap) in RecipeBookComponent
+  public class JuicerRecipeBookComponent extends RecipeBookComponent {
+         ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/renderer/CinnamonBoatRenderer.java:23: error: incompatible types: boolean cannot be converted to ModelLayerLocation
+          super(context, false);
+                         ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/renderer/CinnamonBoatRenderer.java:54: error: incompatible types: Boat cannot be converted to CinnamonChestBoat
+          } else if (boat instanceof CinnamonChestBoat cinnamonChestBoat) {
+                     ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/entity/CinnamonBoat.java:46: error: incompatible types: Optional<String> cannot be converted to String
+              this.setModel(Type.byName(compound.getString("Type")));
+                                                          ^
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/common/crafting/JuicerRecipe.java:153: error: interface expected here
+     public static class Serializer implements RecipeSerializer<JuicerRecipe> {
+                                               ^
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:40: error: cannot find symbol
+          this.ghostRecipe.setRecipe(recipe);
+              ^
+    symbol: variable ghostRecipe
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:42: error: cannot find symbol
+              this.ghostRecipe.addIngredient(Ingredient.of(resultStack.getItemHolder()), slots.get(2).x, slots.get(2).y);
+                  ^
+    symbol: variable ghostRecipe
+  /root/home/forks/worktrees/expanded-delight-26.1.2/src/main/java/ianm1647/expandeddelight/client/gui/JuicerRecipeBookComponent.java:48: error: cannot find symbol
+                  this.ghostRecipe.addIngredient(Ingredient.of(containerStack.getItemHolder()), slots.get(3).x, slots.get(3).y);
+                      ^
+    symbol: variable ghostRecipe
+  100 errors
+  43 warnings
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (powered by Develocity).
+
+BUILD FAILED in 4s
+2 actionable tasks: 1 executed, 1 up-to-date
+Configuration cache entry reused.

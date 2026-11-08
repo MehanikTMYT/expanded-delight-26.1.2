@@ -17,7 +17,7 @@ import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.fml.common.EventBusSubscriber.Bus;
+ 
 import net.neoforged.neoforge.client.ClientHooks;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.client.event.RegisterClientTooltipComponentFactoriesEvent;
@@ -29,7 +29,7 @@ import net.neoforged.neoforge.client.event.RegisterRecipeBookCategoriesEvent;
 
 @EventBusSubscriber(
         modid = "expandeddelight",
-        bus = Bus.MOD,
+        
         value = {Dist.CLIENT}
 )
 public class ClientSetupEvents {

@@ -9,7 +9,7 @@ import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.ShapedRecipeBuilder;
 import net.minecraft.data.recipes.ShapelessRecipeBuilder;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.ItemLike;
@@ -87,15 +87,15 @@ public class CraftingRecipes {
         ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, EDItems.CRANBERRY_GOAT_CHESE_TOAST.get(), 2).requires(Items.BREAD).requires(EDCommonTags.FOODS_GOAT_CHEESE).requires(EDItems.CRANBERRIES.get()).unlockedBy("has_cranberries", InventoryChangeTrigger.TriggerInstance.hasItems(EDItems.CRANBERRIES.get())).save(output);
 
         //fd overrides
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, ModItems.WHEAT_DOUGH.get(), 3).requires(Items.WATER_BUCKET).requires(Items.WHEAT).requires(Items.WHEAT).requires(Items.WHEAT).requires(EDItems.SALT.get()).unlockedBy("has_wheat", InventoryChangeTrigger.TriggerInstance.hasItems(Items.WHEAT)).group("fd_wheat_dough").save(output.withConditions(new ItemExistsCondition("farmersdelight", "wheat_dough")), ResourceLocation.fromNamespaceAndPath("farmersdelight", "wheat_dough_from_water"));
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, ModItems.WHEAT_DOUGH.get(), 3).requires(Tags.Items.EGGS).requires(Items.WHEAT).requires(Items.WHEAT).requires(Items.WHEAT).requires(EDItems.SALT.get()).unlockedBy("has_wheat", InventoryChangeTrigger.TriggerInstance.hasItems(Items.WHEAT)).group("fd_wheat_dough").save(output.withConditions(new ItemExistsCondition("farmersdelight", "wheat_dough")), ResourceLocation.fromNamespaceAndPath("farmersdelight", "wheat_dough_from_eggs"));
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, ModItems.WHEAT_DOUGH.get(), 3).requires(Items.WATER_BUCKET).requires(Items.WHEAT).requires(Items.WHEAT).requires(Items.WHEAT).requires(EDItems.SALT.get()).unlockedBy("has_wheat", InventoryChangeTrigger.TriggerInstance.hasItems(Items.WHEAT)).group("fd_wheat_dough").save(output.withConditions(new ItemExistsCondition("farmersdelight", "wheat_dough")), Identifier.fromNamespaceAndPath("farmersdelight", "wheat_dough_from_water"));
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, ModItems.WHEAT_DOUGH.get(), 3).requires(Tags.Items.EGGS).requires(Items.WHEAT).requires(Items.WHEAT).requires(Items.WHEAT).requires(EDItems.SALT.get()).unlockedBy("has_wheat", InventoryChangeTrigger.TriggerInstance.hasItems(Items.WHEAT)).group("fd_wheat_dough").save(output.withConditions(new ItemExistsCondition("farmersdelight", "wheat_dough")), Identifier.fromNamespaceAndPath("farmersdelight", "wheat_dough_from_eggs"));
     }
 
     public static void recipesFoodBlocks(RecipeOutput output) {
         ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, EDItems.CRANBERRY_COBBLER.get(), 1).pattern("#e#").pattern("aaa").pattern("xOx").define('#', Items.WHEAT).define('e', Tags.Items.EGGS).define('a', EDItems.CRANBERRIES.get()).define('x', Items.SUGAR).define('O', ModItems.PIE_CRUST.get()).unlockedBy("has_pie_crust", InventoryChangeTrigger.TriggerInstance.hasItems(ModItems.PIE_CRUST.get())).save(output);
-        ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, EDItems.CRANBERRY_COBBLER.get(), 1).pattern("##").pattern("##").define('#', EDItems.CRANBERRY_COBBLER_SLICE.get()).unlockedBy("has_cranberry_cobbler_slice", InventoryChangeTrigger.TriggerInstance.hasItems(EDItems.CRANBERRY_COBBLER_SLICE.get())).save(output, ResourceLocation.fromNamespaceAndPath("expandeddelight", "cranberry_cobbler_from_slices"));
+        ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, EDItems.CRANBERRY_COBBLER.get(), 1).pattern("##").pattern("##").define('#', EDItems.CRANBERRY_COBBLER_SLICE.get()).unlockedBy("has_cranberry_cobbler_slice", InventoryChangeTrigger.TriggerInstance.hasItems(EDItems.CRANBERRY_COBBLER_SLICE.get())).save(output, Identifier.fromNamespaceAndPath("expandeddelight", "cranberry_cobbler_from_slices"));
         ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, EDItems.HONEYED_GOAT_CHEESE_TART.get(), 1).pattern("ccc").pattern("ehe").pattern("mOm").define('c', EDCommonTags.FOODS_GOAT_CHEESE).define('h', Items.HONEY_BOTTLE).define('e', Tags.Items.EGGS).define('m', CommonTags.FOODS_MILK).define('O', ModItems.PIE_CRUST.get()).unlockedBy("has_pie_crust", InventoryChangeTrigger.TriggerInstance.hasItems(ModItems.PIE_CRUST.get())).save(output);
-        ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, EDItems.HONEYED_GOAT_CHEESE_TART.get(), 1).pattern("##").pattern("##").define('#', EDItems.HONEYED_GOAT_CHEESE_TART_SLICE.get()).unlockedBy("has_honeyed_goat_cheese_tart_slice", InventoryChangeTrigger.TriggerInstance.hasItems(EDItems.HONEYED_GOAT_CHEESE_TART_SLICE.get())).save(output, ResourceLocation.fromNamespaceAndPath("expandeddelight", "honeyed_goat_cheese_tart_from_slices"));
+        ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, EDItems.HONEYED_GOAT_CHEESE_TART.get(), 1).pattern("##").pattern("##").define('#', EDItems.HONEYED_GOAT_CHEESE_TART_SLICE.get()).unlockedBy("has_honeyed_goat_cheese_tart_slice", InventoryChangeTrigger.TriggerInstance.hasItems(EDItems.HONEYED_GOAT_CHEESE_TART_SLICE.get())).save(output, Identifier.fromNamespaceAndPath("expandeddelight", "honeyed_goat_cheese_tart_from_slices"));
 
 
     }

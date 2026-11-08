@@ -7,7 +7,7 @@ import ianm1647.expandeddelight.common.registry.EDBlocks;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.PackOutput;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
@@ -33,8 +33,8 @@ public class EDBlockStates extends BlockStateProvider {
         return BuiltInRegistries.BLOCK.getKey(block).getPath();
     }
 
-    public ResourceLocation resourceBlock(String path) {
-        return ResourceLocation.fromNamespaceAndPath(ExpandedDelight.MODID, "block/" + path);
+    public Identifier resourceBlock(String path) {
+        return Identifier.fromNamespaceAndPath(ExpandedDelight.MODID, "block/" + path);
     }
 
     public ModelFile existingModel(Block block) {
@@ -58,10 +58,10 @@ public class EDBlockStates extends BlockStateProvider {
         this.slabBlock((SlabBlock) EDBlocks.CINNAMON_SLAB.get(), blockTexture(EDBlocks.CINNAMON_PLANKS.get()), blockTexture(EDBlocks.CINNAMON_PLANKS.get()));
         this.fenceBlock((FenceBlock) EDBlocks.CINNAMON_FENCE.get(), blockTexture(EDBlocks.CINNAMON_PLANKS.get()));
         this.fenceGateBlock((FenceGateBlock) EDBlocks.CINNAMON_FENCE_GATE.get(), blockTexture(EDBlocks.CINNAMON_PLANKS.get()));
-        ResourceLocation doorTop = ResourceLocation.fromNamespaceAndPath(ExpandedDelight.MODID, "block/cinnamon_door_top");
-        ResourceLocation doorBottom = ResourceLocation.fromNamespaceAndPath(ExpandedDelight.MODID, "block/cinnamon_door_bottom");
+        Identifier doorTop = Identifier.fromNamespaceAndPath(ExpandedDelight.MODID, "block/cinnamon_door_top");
+        Identifier doorBottom = Identifier.fromNamespaceAndPath(ExpandedDelight.MODID, "block/cinnamon_door_bottom");
         this.doorBlockWithRenderType((DoorBlock) EDBlocks.CINNAMON_DOOR.get(), doorBottom, doorTop, "cutout");
-        ResourceLocation trapdoor = ResourceLocation.fromNamespaceAndPath(ExpandedDelight.MODID, "block/cinnamon_trapdoor");
+        Identifier trapdoor = Identifier.fromNamespaceAndPath(ExpandedDelight.MODID, "block/cinnamon_trapdoor");
         this.trapdoorBlockWithRenderType((TrapDoorBlock) EDBlocks.CINNAMON_TRAPDOOR.get(), trapdoor, true, "cutout");
         this.trapdoorItem(EDBlocks.CINNAMON_TRAPDOOR.get(), "_bottom");
         this.pressurePlateBlock((PressurePlateBlock) EDBlocks.CINNAMON_PRESSURE_PLATE.get(), blockTexture(EDBlocks.CINNAMON_PLANKS.get()));
@@ -133,7 +133,7 @@ public class EDBlockStates extends BlockStateProvider {
         }, ignored);
     }
 
-    public void customStageBlock(Block block, @Nullable ResourceLocation parent, String textureKey, IntegerProperty ageProperty, List<Integer> suffixes, Property<?>... ignored) {
+    public void customStageBlock(Block block, @Nullable Identifier parent, String textureKey, IntegerProperty ageProperty, List<Integer> suffixes, Property<?>... ignored) {
         this.getVariantBuilder(block).forAllStatesExcept((state) -> {
             int ageSuffix = (Integer)state.getValue(ageProperty);
             String var10000 = this.blockName(block);
@@ -207,7 +207,7 @@ public class EDBlockStates extends BlockStateProvider {
 
     private void leavesBlock(Block block) {
         simpleBlockWithItem(block,
-                models().singleTexture(BuiltInRegistries.BLOCK.getKey(block).getPath(), ResourceLocation.parse("minecraft:block/leaves"),
+                models().singleTexture(BuiltInRegistries.BLOCK.getKey(block).getPath(), Identifier.parse("minecraft:block/leaves"),
                         "all", blockTexture(block)).renderType("cutout"));
     }
 

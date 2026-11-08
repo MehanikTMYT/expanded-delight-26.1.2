@@ -2,7 +2,7 @@ package ianm1647.expandeddelight;
 
 import ianm1647.expandeddelight.common.registry.*;
 import ianm1647.expandeddelight.common.world.tree.EDTreePlacers;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.ModContainer;
@@ -35,8 +35,8 @@ public class ExpandedDelight
         NeoForge.EVENT_BUS.register(this);
     }
 
-    public static ResourceLocation loc(String path) {
-        return ResourceLocation.fromNamespaceAndPath(MODID, path);
+    public static Identifier loc(String path) {
+        return Identifier.fromNamespaceAndPath(MODID, path);
     }
 
     @SubscribeEvent

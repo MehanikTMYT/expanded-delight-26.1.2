@@ -3,7 +3,7 @@ package ianm1647.expandeddelight.client.gui;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipComponent;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.network.chat.Component;
@@ -39,7 +39,7 @@ public class JuicerTooltip implements ClientTooltipComponent {
         }
     }
 
-    public void renderImage(Font font, int mouseX, int mouseY, GuiGraphics gui) {
+    public void renderImage(Font font, int mouseX, int mouseY, GuiGraphicsExtractor gui) {
         if (!this.drinkStack.isEmpty()) {
             gui.renderItem(this.drinkStack, mouseX, mouseY + this.textSpacing, 0);
         }

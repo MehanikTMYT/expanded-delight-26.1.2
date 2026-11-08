@@ -1,7 +1,6 @@
 package ianm1647.expandeddelight.data;
 
 import ianm1647.expandeddelight.data.recipe.*;
-import net.minecraft.MethodsReturnNonnullByDefault;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeOutput;
@@ -11,7 +10,6 @@ import javax.annotation.ParametersAreNonnullByDefault;
 import java.util.concurrent.CompletableFuture;
 
 @ParametersAreNonnullByDefault
-@MethodsReturnNonnullByDefault
 public class EDRecipes extends RecipeProvider {
     public EDRecipes(PackOutput output, CompletableFuture<HolderLookup.Provider> registries) {
         super(output, registries);

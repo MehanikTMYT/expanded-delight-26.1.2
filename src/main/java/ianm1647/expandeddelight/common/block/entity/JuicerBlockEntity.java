@@ -21,7 +21,7 @@ import net.minecraft.core.component.DataComponents;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Component.Serializer;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.Mth;
 import net.minecraft.world.MenuProvider;
@@ -72,7 +72,7 @@ public class JuicerBlockEntity extends SyncedBlockEntity implements MenuProvider
    private ItemStack containerStack;
    private Component customName;
    protected final ContainerData juicerData;
-   private final Object2IntOpenHashMap<ResourceLocation> usedRecipeTracker;
+   private final Object2IntOpenHashMap<Identifier> usedRecipeTracker;
    private final RecipeManager.CachedCheck<RecipeWrapper, JuicerRecipe> quickCheck;
 
    public JuicerBlockEntity(BlockPos pos, BlockState state) {
@@ -106,27 +106,27 @@ public class JuicerBlockEntity extends SyncedBlockEntity implements MenuProvider
       return !juicerStack.is((Item) EDItems.JUICER.get()) ? ItemStack.EMPTY : (juicerStack.getOrDefault(ModDataComponents.CONTAINER.get(), ItemStackWrapper.EMPTY)).getStack();
    }
 
-   public void loadAdditional(CompoundTag compound, HolderLookup.Provider registries) {
+   public void loadAdditional(net.minecraft.world.level.storage.ValueInput input) {
       super.loadAdditional(compound, registries);
       this.inventory.deserializeNBT(registries, compound.getCompound("Inventory"));
       this.juiceTime = compound.getInt("JuiceTime");
       this.juiceTimeTotal = compound.getInt("JuiceTimeTotal");
       this.containerStack = ItemStack.parseOptional(registries, compound.getCompound("Container"));
-      if (compound.contains("CustomName", 8)) {
+      if (compound.contains("CustomName")) {
          this.customName = Serializer.fromJson(compound.getString("CustomName"), registries);
       }
 
       CompoundTag compoundRecipes = compound.getCompound("RecipesUsed");
-      Iterator var4 = compoundRecipes.getAllKeys().iterator();
+      Iterator var4 = compoundRecipes.keySet().iterator();
 
       while(var4.hasNext()) {
          String key = (String)var4.next();
-         this.usedRecipeTracker.put(ResourceLocation.parse(key), compoundRecipes.getInt(key));
+         this.usedRecipeTracker.put(Identifier.parse(key), compoundRecipes.getInt(key));
       }
 
    }
 
-   public void saveAdditional(CompoundTag compound, HolderLookup.Provider registries) {
+   public void saveAdditional(net.minecraft.world.level.storage.ValueOutput output) {
       super.saveAdditional(compound, registries);
       compound.putInt("JuiceTime", this.juiceTime);
       compound.putInt("JuiceTimeTotal", this.juiceTime);
@@ -300,7 +300,7 @@ public class JuicerBlockEntity extends SyncedBlockEntity implements MenuProvider
 
    public void setRecipeUsed(@Nullable RecipeHolder<?> recipe) {
       if (recipe != null) {
-         ResourceLocation recipeID = recipe.id();
+         Identifier recipeID = recipe.id();
          this.usedRecipeTracker.addTo(recipeID, 1);
       }
 
@@ -322,7 +322,7 @@ public class JuicerBlockEntity extends SyncedBlockEntity implements MenuProvider
       ObjectIterator var4 = this.usedRecipeTracker.object2IntEntrySet().iterator();
 
       while(var4.hasNext()) {
-         Object2IntMap.Entry<ResourceLocation> entry = (Object2IntMap.Entry)var4.next();
+         Object2IntMap.Entry<Identifier> entry = (Object2IntMap.Entry)var4.next();
          level.getRecipeManager().byKey(entry.getKey()).ifPresent((recipe) -> {
             list.add(recipe);
             splitAndSpawnExperience((ServerLevel)level, pos, entry.getIntValue(), ((JuicerRecipe)recipe.value()).getExperience());

@@ -5,7 +5,7 @@ import ianm1647.expandeddelight.common.registry.EDBlocks;
 import ianm1647.expandeddelight.common.registry.EDItems;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.PackOutput;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
@@ -92,25 +92,25 @@ public class EDItemModels extends ItemModelProvider {
 
     private void itemBlockItem(Block block, Item item) {
         withExistingParent(BuiltInRegistries.BLOCK.getKey(block).getPath(),
-                ResourceLocation.parse("item/generated")).texture("layer0",
-                ResourceLocation.fromNamespaceAndPath(ExpandedDelight.MODID, "item/" + BuiltInRegistries.ITEM.getKey(item).getPath()));
+                Identifier.parse("item/generated")).texture("layer0",
+                Identifier.fromNamespaceAndPath(ExpandedDelight.MODID, "item/" + BuiltInRegistries.ITEM.getKey(item).getPath()));
     }
 
     private void plantItem(Block item) {
         withExistingParent(BuiltInRegistries.BLOCK.getKey(item).getPath(),
-                ResourceLocation.parse("item/generated")).texture("layer0",
-                ResourceLocation.fromNamespaceAndPath(ExpandedDelight.MODID, "block/" + BuiltInRegistries.BLOCK.getKey(item).getPath()));
+                Identifier.parse("item/generated")).texture("layer0",
+                Identifier.fromNamespaceAndPath(ExpandedDelight.MODID, "block/" + BuiltInRegistries.BLOCK.getKey(item).getPath()));
     }
 
     public void buttonItem(Block block, Block baseBlock) {
         this.withExistingParent(BuiltInRegistries.BLOCK.getKey(block).getPath(), mcLoc("block/button_inventory"))
-                .texture("texture",  ResourceLocation.fromNamespaceAndPath(ExpandedDelight.MODID,
+                .texture("texture",  Identifier.fromNamespaceAndPath(ExpandedDelight.MODID,
                         "block/" + BuiltInRegistries.BLOCK.getKey(baseBlock).getPath()));
     }
 
     public void fenceItem(Block block, Block baseBlock) {
         this.withExistingParent(BuiltInRegistries.BLOCK.getKey(block).getPath(), mcLoc("block/fence_inventory"))
-                .texture("texture",  ResourceLocation.fromNamespaceAndPath(ExpandedDelight.MODID,
+                .texture("texture",  Identifier.fromNamespaceAndPath(ExpandedDelight.MODID,
                         "block/" + BuiltInRegistries.BLOCK.getKey(baseBlock).getPath()));
     }
 }

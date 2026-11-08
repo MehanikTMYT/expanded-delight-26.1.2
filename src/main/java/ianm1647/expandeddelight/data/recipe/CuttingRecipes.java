@@ -3,7 +3,7 @@ package ianm1647.expandeddelight.data.recipe;
 import ianm1647.expandeddelight.common.registry.EDItems;
 import ianm1647.expandeddelight.common.tag.EDTags;
 import net.minecraft.data.recipes.RecipeOutput;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
@@ -31,7 +31,7 @@ public class CuttingRecipes {
         CuttingBoardRecipeBuilder.cuttingRecipe(Ingredient.of(EDItems.CINNAMON_LOG.get()), Ingredient.of(ItemTags.AXES), EDItems.CINNAMON_STICK.get(), 4).addResult(EDItems.CINNAMON_STRIPPED_LOG.get()).save(output);
         CuttingBoardRecipeBuilder.cuttingRecipe(Ingredient.of(EDItems.CINNAMON_WOOD.get()), Ingredient.of(ItemTags.AXES), EDItems.CINNAMON_STICK.get(), 6).addResult(EDItems.CINNAMON_STRIPPED_WOOD.get()).save(output);
 
-        CuttingBoardRecipeBuilder.cuttingRecipe(Ingredient.of(Items.SUGAR_CANE), Ingredient.of(EDTags.CRUSHING_TOOLS), Items.SUGAR, 2).addResultWithChance(Items.SUGAR, 0.15f).save(output, ResourceLocation.fromNamespaceAndPath("expandeddelight", "sugar_cane"));
+        CuttingBoardRecipeBuilder.cuttingRecipe(Ingredient.of(Items.SUGAR_CANE), Ingredient.of(EDTags.CRUSHING_TOOLS), Items.SUGAR, 2).addResultWithChance(Items.SUGAR, 0.15f).save(output, Identifier.fromNamespaceAndPath("expandeddelight", "sugar_cane"));
         CuttingBoardRecipeBuilder.cuttingRecipe(Ingredient.of(EDItems.SALT_ROCK.get()), Ingredient.of(EDTags.CRUSHING_TOOLS), EDItems.SALT.get(), 2).addResultWithChance(EDItems.SALT.get(), 0.15f).save(output);
         CuttingBoardRecipeBuilder.cuttingRecipe(Ingredient.of(EDItems.CINNAMON_STICK.get()), Ingredient.of(EDTags.CRUSHING_TOOLS), EDItems.CINNAMON.get(), 2).addResultWithChance(EDItems.CINNAMON.get(), 0.15f).save(output);
         CuttingBoardRecipeBuilder.cuttingRecipe(Ingredient.of(Items.BLAZE_ROD), Ingredient.of(EDTags.CRUSHING_TOOLS), Items.BLAZE_POWDER, 3).addResultWithChance(Items.BLAZE_POWDER, 0.15f).save(output);

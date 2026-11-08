@@ -8,7 +8,7 @@ import ianm1647.expandeddelight.common.registry.EDMenuTypes;
 import com.mojang.datafixers.util.Pair;
 import ianm1647.expandeddelight.common.tag.EDTags;
 import net.minecraft.network.FriendlyByteBuf;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.player.StackedContents;
@@ -24,12 +24,12 @@ import net.neoforged.neoforge.items.wrapper.RecipeWrapper;
 
 import java.util.Objects;
 
-public class JuicerMenu extends RecipeBookMenu<RecipeWrapper, JuicerRecipe> {
+public class JuicerMenu extends RecipeBookMenu {
     private int output = 4;
     private int display = 2;
     private int bottle = 3;
 
-    public static final ResourceLocation EMPTY_CONTAINER_SLOT_BOTTLE = ResourceLocation.fromNamespaceAndPath(ExpandedDelight.MODID, "item/empty_container_slot_bottle");
+    public static final Identifier EMPTY_CONTAINER_SLOT_BOTTLE = Identifier.fromNamespaceAndPath(ExpandedDelight.MODID, "item/empty_container_slot_bottle");
     public final JuicerBlockEntity tileEntity;
     public final ItemStackHandler inventory;
     private final ContainerData juicerData;
@@ -61,7 +61,7 @@ public class JuicerMenu extends RecipeBookMenu<RecipeWrapper, JuicerRecipe> {
 
         this.addSlot(new JuicerDrinkSlot(this.inventory, display, 118, 26));
         this.addSlot(new SlotItemHandler(this.inventory, bottle, 86, 55) {
-            public Pair<ResourceLocation, ResourceLocation> m_7543_() {
+            public Pair<Identifier, Identifier> m_7543_() {
                 return Pair.of(InventoryMenu.BLOCK_ATLAS, JuicerMenu.EMPTY_CONTAINER_SLOT_BOTTLE);
             }
         });

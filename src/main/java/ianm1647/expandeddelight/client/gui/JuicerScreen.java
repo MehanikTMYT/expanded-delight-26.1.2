@@ -5,15 +5,16 @@ import ianm1647.expandeddelight.EDConfig;
 import ianm1647.expandeddelight.common.block.entity.container.JuicerMenu;
 import com.mojang.blaze3d.systems.RenderSystem;
 import net.minecraft.ChatFormatting;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.ImageButton;
 import net.minecraft.client.gui.components.WidgetSprites;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.gui.screens.recipebook.RecipeBookComponent;
 import net.minecraft.client.gui.screens.recipebook.RecipeUpdateListener;
+import net.minecraft.world.item.crafting.display.RecipeDisplay;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.inventory.ClickType;
 import net.minecraft.world.inventory.Slot;
@@ -27,8 +28,8 @@ import java.util.List;
 
 @ParametersAreNonnullByDefault
 public class JuicerScreen extends AbstractContainerScreen<JuicerMenu> implements RecipeUpdateListener {
-    private static final WidgetSprites RECIPE_BUTTON = new WidgetSprites(ResourceLocation.withDefaultNamespace("recipe_book/button"), ResourceLocation.withDefaultNamespace("recipe_book/button_highlighted"));
-    private static final ResourceLocation BACKGROUND_TEXTURE = ResourceLocation.fromNamespaceAndPath(ExpandedDelight.MODID, "textures/gui/juicer.png");
+    private static final WidgetSprites RECIPE_BUTTON = new WidgetSprites(Identifier.withDefaultNamespace("recipe_book/button"), Identifier.withDefaultNamespace("recipe_book/button_highlighted"));
+    private static final Identifier BACKGROUND_TEXTURE = Identifier.fromNamespaceAndPath(ExpandedDelight.MODID, "textures/gui/juicer.png");
     private static final Rectangle PROGRESS_ARROW = new Rectangle(71, 25, 0, 17);
     private final JuicerRecipeBookComponent recipeBookComponent = new JuicerRecipeBookComponent();
     private boolean widthTooNarrow;
@@ -64,7 +65,7 @@ public class JuicerScreen extends AbstractContainerScreen<JuicerMenu> implements
         this.recipeBookComponent.tick();
     }
 
-    public void render(GuiGraphics gui, int mouseX, int mouseY, float partialTicks) {
+    public void render(GuiGraphicsExtractor gui, int mouseX, int mouseY, float partialTicks) {
         if (this.recipeBookComponent.isVisible() && this.widthTooNarrow) {
             this.renderBackground(gui, mouseX, mouseY, partialTicks);
             this.recipeBookComponent.render(gui, mouseX, mouseY, partialTicks);
@@ -78,7 +79,7 @@ public class JuicerScreen extends AbstractContainerScreen<JuicerMenu> implements
         this.recipeBookComponent.renderTooltip(gui, this.leftPos, this.topPos, mouseX, mouseY);
     }
 
-    protected void renderMealDisplayTooltip(GuiGraphics gui, int mouseX, int mouseY) {
+    protected void renderMealDisplayTooltip(GuiGraphicsExtractor gui, int mouseX, int mouseY) {
         if (this.minecraft != null && this.minecraft.player != null && (this.menu).getCarried().isEmpty() && this.hoveredSlot != null && this.hoveredSlot.hasItem()) {
             if (this.hoveredSlot.index == 2) {
                 List<Component> tooltip = new ArrayList();
@@ -95,12 +96,12 @@ public class JuicerScreen extends AbstractContainerScreen<JuicerMenu> implements
 
     }
 
-    protected void renderBg(GuiGraphics gui, float partialTicks, int mouseX, int mouseY) {
+    protected void renderBg(GuiGraphicsExtractor gui, float partialTicks, int mouseX, int mouseY) {
         RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, 1.0F);
         if (this.minecraft != null) {
-            gui.blit(BACKGROUND_TEXTURE, this.leftPos, this.topPos, 0, 0, this.imageWidth, this.imageHeight);
+            gui.blit(BACKGROUND_TEXTURE, this.leftPos, this.topPos, 0, 0, 0.0f, 0.0f, (float)this.imageWidth, (float)this.imageHeight);
             int l = (this.menu).getJuiceProgressionScaled();
-            gui.blit(BACKGROUND_TEXTURE, this.leftPos + PROGRESS_ARROW.x, this.topPos + PROGRESS_ARROW.y, 176, 0, l + 1, PROGRESS_ARROW.height);
+            gui.blit(BACKGROUND_TEXTURE, this.leftPos + PROGRESS_ARROW.x, this.topPos + PROGRESS_ARROW.y, 176, 0, 176.0f, 0.0f, (float)(l + 1), (float)PROGRESS_ARROW.height);
         }
     }
 
@@ -129,6 +130,11 @@ public class JuicerScreen extends AbstractContainerScreen<JuicerMenu> implements
 
     public void recipesUpdated() {
         this.recipeBookComponent.recipesUpdated();
+    }
+
+    @Override
+    public void fillGhostRecipe(net.minecraft.world.item.crafting.display.RecipeDisplay recipeDisplay) {
+        // port-26.1.2: stubbed
     }
 
     @Nonnull

@@ -2,19 +2,18 @@ package ianm1647.expandeddelight.data.builder;
 
 import ianm1647.expandeddelight.client.recipebook.JuicerRecipeBookTab;
 import ianm1647.expandeddelight.common.crafting.JuicerRecipe;
-import net.minecraft.MethodsReturnNonnullByDefault;
 import net.minecraft.advancements.Advancement;
 import net.minecraft.advancements.AdvancementRequirements;
 import net.minecraft.advancements.AdvancementRewards;
 import net.minecraft.advancements.Criterion;
-import net.minecraft.advancements.critereon.InventoryChangeTrigger;
-import net.minecraft.advancements.critereon.ItemPredicate;
-import net.minecraft.advancements.critereon.RecipeUnlockedTrigger;
+import net.minecraft.advancements.criterion.InventoryChangeTrigger;
+import net.minecraft.advancements.criterion.ItemPredicate;
+import net.minecraft.advancements.criterion.RecipeUnlockedTrigger;
 import net.minecraft.core.NonNullList;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.recipes.RecipeBuilder;
 import net.minecraft.data.recipes.RecipeOutput;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -28,7 +27,6 @@ import java.util.Map;
 import java.util.Objects;
 
 @ParametersAreNonnullByDefault
-@MethodsReturnNonnullByDefault
 public class JuicerRecipeBuilder implements RecipeBuilder {
     private JuicerRecipeBookTab tab;
     private final NonNullList<Ingredient> ingredients;
@@ -118,21 +116,21 @@ public class JuicerRecipeBuilder implements RecipeBuilder {
     }
 
     public void build(RecipeOutput output) {
-        ResourceLocation location = BuiltInRegistries.ITEM.getKey(this.result);
-        this.save(output, ResourceLocation.fromNamespaceAndPath("expandeddelight", location.getPath()));
+        Identifier location = BuiltInRegistries.ITEM.getKey(this.result);
+        this.save(output, Identifier.fromNamespaceAndPath("expandeddelight", location.getPath()));
     }
 
     public void build(RecipeOutput outputIn, String save) {
-        ResourceLocation resourcelocation = BuiltInRegistries.ITEM.getKey(this.result);
-        if (ResourceLocation.parse(save).equals(resourcelocation)) {
+        Identifier resourcelocation = BuiltInRegistries.ITEM.getKey(this.result);
+        if (Identifier.parse(save).equals(resourcelocation)) {
             throw new IllegalStateException("Juicing Recipe " + save + " should remove its 'save' argument");
         } else {
-            this.save(outputIn, ResourceLocation.parse(save));
+            this.save(outputIn, Identifier.parse(save));
         }
     }
 
-    public void save(RecipeOutput output, ResourceLocation id) {
-        ResourceLocation recipeId = id.withPrefix("juicing/");
+    public void save(RecipeOutput output, Identifier id) {
+        Identifier recipeId = id.withPrefix("juicing/");
         Advancement.Builder advancementBuilder = output.advancement().addCriterion("has_the_recipe", RecipeUnlockedTrigger.unlocked(recipeId)).rewards(AdvancementRewards.Builder.recipe(recipeId)).requirements(AdvancementRequirements.Strategy.OR);
         this.criteria.forEach(advancementBuilder::addCriterion); 
         Objects.requireNonNull(advancementBuilder);

@@ -10,20 +10,20 @@ import net.minecraft.client.model.geom.ModelLayerLocation;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.renderer.entity.BoatRenderer;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
-import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.entity.vehicle.Boat;
+import net.minecraft.resources.Identifier;
+import net.minecraft.world.entity.vehicle.boat.Boat;
 
 import java.util.Map;
 import java.util.stream.Stream;
 
 public class CinnamonBoatRenderer extends BoatRenderer {
-    private final Map<CinnamonBoat.Type, Pair<ResourceLocation, ListModel<Boat>>> boatResources;
+    private final Map<CinnamonBoat.Type, Pair<Identifier, ListModel<Boat>>> boatResources;
 
     public CinnamonBoatRenderer(EntityRendererProvider.Context context, boolean chestBoat) {
         super(context, false);
         this.shadowRadius = 0.8F;
         this.boatResources = Stream.of(CinnamonBoat.Type.values()).collect(ImmutableMap.toImmutableMap((key) -> key, (model) ->
-                Pair.of(ResourceLocation.fromNamespaceAndPath(ExpandedDelight.MODID, getTextureLocation(model, chestBoat)), createBoatModel(context, model, chestBoat))));
+                Pair.of(Identifier.fromNamespaceAndPath(ExpandedDelight.MODID, getTextureLocation(model, chestBoat)), createBoatModel(context, model, chestBoat))));
     }
 
     private static String getTextureLocation(CinnamonBoat.Type type, boolean chestBoat) {
@@ -37,7 +37,7 @@ public class CinnamonBoatRenderer extends BoatRenderer {
     }
 
     private static ModelLayerLocation getModel(String name, String model) {
-        return new ModelLayerLocation(ResourceLocation.fromNamespaceAndPath(ExpandedDelight.MODID, name), model);
+        return new ModelLayerLocation(Identifier.fromNamespaceAndPath(ExpandedDelight.MODID, name), model);
     }
 
     public static ModelLayerLocation boatTextureLocation(CinnamonBoat.Type type) {
@@ -48,7 +48,7 @@ public class CinnamonBoatRenderer extends BoatRenderer {
         return getModel("chest_boat/" + type.getName(), "main");
     }
 
-    public Pair<ResourceLocation, ListModel<Boat>> getModelWithLocation(Boat boat) {
+    public Pair<Identifier, ListModel<Boat>> getModelWithLocation(Boat boat) {
         if (boat instanceof CinnamonBoat cinnamonBoat) {
             return this.boatResources.get(cinnamonBoat.getModel());
         } else if (boat instanceof CinnamonChestBoat cinnamonChestBoat) {

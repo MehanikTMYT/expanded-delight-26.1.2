@@ -9,7 +9,7 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
 import net.minecraft.data.tags.TagsProvider;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
@@ -176,7 +176,7 @@ public class EDItemTags extends ItemTagsProvider {
                 .add(EDItems.CHEESE_SLICE.get());
         tag(EDCommonTags.FOODS_GOAT_CHEESE)
                 .add(EDItems.GOAT_CHEESE_SLICE.get())
-                .addOptional(ResourceLocation.fromNamespaceAndPath("hearthandharvest", "goat_cheese_slice"));
+                .addOptional(Identifier.fromNamespaceAndPath("hearthandharvest", "goat_cheese_slice"));
         //jams
         tag(EDCommonTags.JAMS)
                 .addTag(EDCommonTags.JAMS_SWEET_BERRY)

@@ -4,7 +4,7 @@ import ianm1647.expandeddelight.ExpandedDelight;
 import ianm1647.expandeddelight.common.registry.EDItems;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.npc.VillagerProfession;
 import net.minecraft.world.entity.npc.VillagerTrades;
 import net.minecraft.world.item.ItemStack;
@@ -32,7 +32,7 @@ public class EDVillagerEvents {
     public static void onVillagerTrades(VillagerTradesEvent event) {
             Int2ObjectMap<List<VillagerTrades.ItemListing>> trades = event.getTrades();
             VillagerProfession profession = event.getType();
-            ResourceLocation professionKey = BuiltInRegistries.VILLAGER_PROFESSION.getKey(profession);
+            Identifier professionKey = BuiltInRegistries.VILLAGER_PROFESSION.getKey(profession);
             if (professionKey.getPath().equals("farmer")) {
                 trades.get(1).add(emeraldForItemsTrade(EDItems.ASPARAGUS.get(), 27, 16, 2));
                 trades.get(1).add(emeraldForItemsTrade(EDItems.CHILI_PEPPER.get(), 24, 16, 2));
